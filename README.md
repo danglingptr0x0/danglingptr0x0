@@ -293,7 +293,7 @@ Swedish 970 XP
 🎮 Elite Dangerous                  🕘 383 hrs 8 mins
 🎮 Deus Ex: Mankind Divided™        🕘 266 hrs 51 mins
 🎮 Deus Ex: Human Revolution - Director's Cut 🕘 261 hrs 24 mins
-🎮 VRChat                           🕘 226 hrs 58 mins
+🎮 VRChat                           🕘 233 hrs 12 mins
 ```
 <!-- Powered by https://github.com/YouEclipse/steam-box . -->
 <!-- steam-box end -->
