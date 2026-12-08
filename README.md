@@ -278,7 +278,7 @@ My primary interest lies within systems engineering. As I grew up, I learned jus
 <!-- duolingo start -->
 Duolingo progress
 ```text
-Streak 1 days
+Streak 0 days
 Total XP 970
 Swedish 970 XP
 ```
