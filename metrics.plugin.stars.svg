@@ -23,7 +23,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>tug-benson/omarchy-kvm</span>
-                                        <span>starred 5 hours ago</span>
+                                        <span>starred 1 day ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Omarchy KVM Manager — libvirt/QEMU VM control from the Omarchy bar (virsh, virt-viewer, snapshots, NAT)</div>
@@ -76,7 +76,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>28allday/omarchy-network-scan</span>
-                                        <span>starred 5 hours ago</span>
+                                        <span>starred 1 day ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Omarchy shell plugin that scans your LAN and identifies every device on it — name, vendor, role and OS — plus your Tailscale peers.</div>
@@ -129,7 +129,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>tug-benson/omarchy-security-center</span>
-                                        <span>starred 5 hours ago</span>
+                                        <span>starred 1 day ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Unified security posture dashboard for Omarchy — Lynis, ClamAV, UFW, RKHunter, systemd exposure, CVE ticker, global indice, exceptions, one-click scans</div>
@@ -182,7 +182,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>jankeesvw/omarchy-github-build-monitor</span>
-                                        <span>starred 6 hours ago</span>
+                                        <span>starred 1 day ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Whether the branch you deploy from is green right now, in the Omarchy bar.</div>
@@ -235,7 +235,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>joshuagemvicente/omarchy-plugin-github</span>
-                                        <span>starred 6 hours ago</span>
+                                        <span>starred 1 day ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">GitHub activity, queues, inbox and active-account git identity for the Omarchy bar</div>
