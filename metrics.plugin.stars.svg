@@ -23,7 +23,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>KhronosGroup/OpenXR-SDK</span>
-                                        <span>starred 7 days ago</span>
+                                        <span>starred 8 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Generated headers and sources for OpenXR loader.</div>
@@ -76,7 +76,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>KhronosGroup/OpenXR-SDK-Source</span>
-                                        <span>starred 7 days ago</span>
+                                        <span>starred 8 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Sources for OpenXR loader, basic API layers, and example code.</div>
@@ -129,7 +129,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>gelzinn/omarclip</span>
-                                        <span>starred 9 days ago</span>
+                                        <span>starred 10 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Instant replay for Omarchy, like NVIDIA ShadowPlay's Alt+F10. Press a hotkey to save the last minutes of your screen as a clip, with quality presets, GPU encoding and clips filed by app.</div>
@@ -182,7 +182,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>tug-benson/omarchy-kvm</span>
-                                        <span>starred 10 days ago</span>
+                                        <span>starred 11 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Omarchy KVM Manager — libvirt/QEMU VM control from the Omarchy bar (virsh, virt-viewer, snapshots, NAT)</div>
@@ -235,7 +235,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>28allday/omarchy-network-scan</span>
-                                        <span>starred 10 days ago</span>
+                                        <span>starred 11 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Omarchy shell plugin that scans your LAN and identifies every device on it — name, vendor, role and OS — plus your Tailscale peers.</div>
